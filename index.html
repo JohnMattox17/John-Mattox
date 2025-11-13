@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>About John - Motivator & Airman</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="top-header">
+        <div class="logo-area">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/37/Georgia_Bulldogs_logo.svg" alt="UGA Logo" class="logo" />
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7f/US_Air_Force_logo.png" alt="U.S. Air Force Logo" class="logo" />
+        </div>
+        <div class="title-area">
+            <h1>John Mattox</h1>
+            <p class="subtitle">Encourager • Airman • People-First Leader</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="bio-section">
+            <h2>Who I Am</h2>
+            <p>
+                My name is <strong>John Mattox</strong>. I’m originally from <strong>Georgia</strong>, and I proudly serve in the
+                <strong>United States Air Force</strong>. I am extremely motivated and dedicated to helping people,
+                encouraging others, and making a positive impact everywhere I go.
+            </p>
+            <p>
+                Whether it’s supporting my community, uplifting my friends and family, or motivating people to keep
+                pushing toward their goals, my purpose is to serve and inspire.
+            </p>
+        </section>
+
+        <section class="verse-section">
+            <h2>Daily Bible Verse</h2>
+            <p id="verse-text" class="verse-text"></p>
+            <p id="verse-ref" class="verse-ref"></p>
+        </section>
+
+        <section class="comments-section">
+            <h2>Share a Comment About John</h2>
+            <p class="section-intro">
+                Leave a message about how John has encouraged you, supported you, or made a difference in your life.
+                Your comment will stay on this page (stored in your browser) until it is removed.
+            </p>
+
+            <form id="comment-form" class="comment-form">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required />
+                </div>
+                <div class="form-group">
+                    <label for="comment">Your Comment</label>
+                    <textarea id="comment" name="comment" rows="4" placeholder="Type your comment here..." required></textarea>
+                </div>
+                <button type="submit" class="btn primary-btn">Post Comment</button>
+            </form>
+
+            <div class="manage-bar">
+                <span>Manage comments:</span>
+                <button id="toggle-delete" class="btn secondary-btn">Show Delete Buttons</button>
+            </div>
+
+            <div id="comments-list" class="comments-list">
+                <!-- Comments will be injected here by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>Built for John Mattox — Motivating, serving, and encouraging others every day.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
